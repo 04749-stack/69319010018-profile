@@ -11,6 +11,7 @@
     <h2>Messages from teammates</h2>
     <div id="friend-messages">
         <!-- Friends, please add your messages below -->
-�69319010018 marinee�   </div>
+�69319010018 marinee
+</div> view
 </body>
 </html>
